@@ -383,10 +383,6 @@ manifest:
       path: modules/lib/zcbor
   # zephyr-keep-sorted-stop
 
-    - name: my_app
-      remote: personal
-      revision: main
-      path: my_app
     - name: my_drivers
       remote: personal
       revision: main
